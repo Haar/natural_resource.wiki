@@ -1,0 +1,1 @@
+Natural Resource provides a few key components out-the-box. 
